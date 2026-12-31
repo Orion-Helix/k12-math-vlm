@@ -1,0 +1,1 @@
+{"seed": 42, "batch": 12, "full": false, "cpt": 45, "align": 95, "sft": 420, "rl": 40, "lr": {"cpt": 0.00012, "align": 0.0015, "sft": 0.00014, "rl": 0.000009}, "group": 4, "prompts": 4, "temperature": 1.12, "beta": 0.04, "epochs": 2}

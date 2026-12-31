@@ -1,0 +1,40 @@
+{
+  "test": {
+    "source": 601,
+    "non_numeric": 60,
+    "kept": 541,
+    "sha256": "86d76af5feffd642dac209acb9ea31ecbd6b0fdcd87004f501c272a39eabdb5c",
+    "topics": {
+      "length": 28,
+      "angle": 224,
+      "area": 62,
+      "other": 227
+    }
+  },
+  "validation": {
+    "source": 300,
+    "cross_image": 76,
+    "non_numeric": 23,
+    "kept": 201,
+    "sha256": "5fc4781a84c089e4cdbb3f020f30f4819d11bc314e92642c18501ad58e47689e",
+    "topics": {
+      "other": 94,
+      "angle": 73,
+      "area": 25,
+      "length": 9
+    }
+  },
+  "train": {
+    "source": 2101,
+    "cross_image": 627,
+    "non_numeric": 180,
+    "kept": 1294,
+    "sha256": "83f540e29dea49f6a7ef4e6e09cb79b79d3c0f975dfd742c669f863038045de9",
+    "topics": {
+      "other": 613,
+      "angle": 414,
+      "area": 206,
+      "length": 61
+    }
+  }
+}

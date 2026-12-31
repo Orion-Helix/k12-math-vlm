@@ -1,0 +1,30 @@
+{
+  "validation": {
+    "n": 201,
+    "clear": 9,
+    "missing": 4,
+    "valid": 201,
+    "prior_hits": 4,
+    "prior": "8",
+    "by_topic": {
+      "angle": 0.0273972602739726,
+      "area": 0,
+      "length": 0.1111111111111111,
+      "other": 0.06382978723404255
+    }
+  },
+  "test": {
+    "n": 541,
+    "clear": 11,
+    "missing": 4,
+    "valid": 541,
+    "prior_hits": 9,
+    "prior": "8",
+    "by_topic": {
+      "angle": 0.004464285714285714,
+      "area": 0,
+      "length": 0.03571428571428571,
+      "other": 0.039647577092511016
+    }
+  }
+}

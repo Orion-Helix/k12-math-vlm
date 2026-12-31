@@ -1,0 +1,10 @@
+{"seed": 42, "policy": "grpo", "n": 192, "hits": 86, "active": 62, "updates": 58}
+{"seed": 42, "policy": "gspo", "n": 192, "hits": 86, "active": 65, "updates": 58}
+{"seed": 43, "policy": "grpo", "n": 192, "hits": 87, "active": 49, "updates": 52}
+{"seed": 43, "policy": "gspo", "n": 192, "hits": 86, "active": 51, "updates": 54}
+{"seed": 44, "policy": "grpo", "n": 192, "hits": 86, "active": 52, "updates": 48}
+{"seed": 44, "policy": "gspo", "n": 192, "hits": 86, "active": 54, "updates": 52}
+{"seed": 45, "policy": "grpo", "n": 192, "hits": 86, "active": 42, "updates": 42}
+{"seed": 45, "policy": "gspo", "n": 192, "hits": 86, "active": 41, "updates": 44}
+{"seed": 46, "policy": "grpo", "n": 192, "hits": 86, "active": 53, "updates": 50}
+{"seed": 46, "policy": "gspo", "n": 192, "hits": 86, "active": 54, "updates": 48}

@@ -1,0 +1,1 @@
+{"seed":73,"rank":8,"layers":16,"pixels":147456,"sft":512,"rl":160,"lr":0.0001,"rl_lr":0.000005,"k":4,"temperature":0.9,"beta":0.04,"epochs":2,"validate":64,"save_every":16}
